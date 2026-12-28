@@ -13,44 +13,36 @@ Each picture shows one scene. Once the plugin is installed, type the command und
 
 ### Animals that react to Claude
 
-<table>
-<tr>
-<td align="center" valign="top" width="33%"><img src="previews/owl.svg" width="220" alt="Kernel the owl"><br><b>Kernel the owl</b><br><code>/scene owl</code><br>Reads while Claude works. Flies off when Claude searches the web.</td>
-<td align="center" valign="top" width="33%"><img src="previews/penguin.svg" width="220" alt="Pixel the penguin"><br><b>Pixel the penguin</b><br><code>/scene penguin</code><br>Fishes for photons while Claude works. Slides off on his belly when Claude searches.</td>
-<td align="center" valign="top" width="33%"><img src="previews/yak.svg" width="220" alt="Gluon the yak"><br><b>Gluon the yak</b><br><code>/scene yak</code><br>Grazes while Claude works. Trots off with a magnifying glass when Claude searches.</td>
-</tr>
-</table>
+| Kernel the owl | Pixel the penguin | Gluon the yak |
+|:---:|:---:|:---:|
+| ![Kernel the owl](previews/owl.svg) | ![Pixel the penguin](previews/penguin.svg) | ![Gluon the yak](previews/yak.svg) |
+| `/scene owl`<br>Reads while Claude works.<br>Flies off when Claude<br>searches the web. | `/scene penguin`<br>Fishes for photons while<br>Claude works. Slides off on<br>his belly when Claude<br>searches. | `/scene yak`<br>Grazes while Claude works.<br>Trots off with a magnifying<br>glass when Claude searches. |
 
 When the search is over, they come back.
 
 ### More animals and a tree
 
-<table>
-<tr>
-<td align="center" valign="top" width="33%"><img src="previews/cat.svg" width="220" alt="Scatter the cat"><br><b>Scatter the cat</b><br><code>/scene cat</code><br>Plans to take Kernel's book. It always backfires.</td>
-<td align="center" valign="top" width="33%"><img src="previews/cat-desk.svg" width="220" alt="Scatter at his desk"><br><b>Scatter at his desk</b><br><code>/scene cat-desk</code><br>Draws a plan, then peeks over it.</td>
-<td align="center" valign="top" width="33%"><img src="previews/hummingbird.svg" width="220" alt="Hummingbird"><br><b>Hummingbird</b><br><code>/scene hummingbird</code><br>Its wing feathers are the paths of photons.</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%"><img src="previews/barn.svg" width="220" alt="Barn owl"><br><b>Barn owl</b><br><code>/scene barn</code><br>Glides with its wings spread.</td>
-<td align="center" valign="top" width="33%"><img src="previews/jaguar.svg" width="220" alt="Jaguar"><br><b>Jaguar</b><br><code>/scene jaguar</code><br>Each spot is the pattern a thin X-ray beam leaves as it scatters.</td>
-<td align="center" valign="top" width="33%"><img src="previews/tree.svg" width="220" alt="Ceiba tree"><br><b>Ceiba tree</b><br><code>/scene tree</code><br>Sparks drift up from its crown.</td>
-</tr>
-</table>
+| Scatter the cat | Scatter at his desk | Hummingbird |
+|:---:|:---:|:---:|
+| ![Scatter the cat](previews/cat.svg) | ![Scatter at his desk](previews/cat-desk.svg) | ![Hummingbird](previews/hummingbird.svg) |
+| `/scene cat`<br>Plans to take Kernel's book.<br>It always backfires. | `/scene cat-desk`<br>Draws a plan, then peeks over<br>it. | `/scene hummingbird`<br>Its wing feathers are the<br>paths of photons. |
+
+| Barn owl | Jaguar | Ceiba tree |
+|:---:|:---:|:---:|
+| ![Barn owl](previews/barn.svg) | ![Jaguar](previews/jaguar.svg) | ![Ceiba tree](previews/tree.svg) |
+| `/scene barn`<br>Glides with its wings spread. | `/scene jaguar`<br>Each spot is the pattern a<br>thin X-ray beam leaves as it<br>scatters. | `/scene tree`<br>Sparks drift up from its<br>crown. |
 
 ### X-ray physics
 
-<table>
-<tr>
-<td align="center" valign="top" width="33%"><img src="previews/orbit.svg" width="220" alt="CT scan"><br><b>CT scan</b><br><code>/scene orbit</code><br>An X-ray source and a detector circle a head.</td>
-<td align="center" valign="top" width="33%"><img src="previews/sinogram.svg" width="220" alt="Sinogram"><br><b>Sinogram</b><br><code>/scene sinogram</code><br>The waves a CT scan records before they become an image.</td>
-<td align="center" valign="top" width="33%"><img src="previews/clean.svg" width="220" alt="Clearing image"><br><b>Clearing image</b><br><code>/scene clean</code><br>A hazy image slowly clears.</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%"><img src="previews/ripples.svg" width="220" alt="Ripples"><br><b>Ripples</b><br><code>/scene ripples</code><br>Thin beams land and spread out.</td>
-<td align="center" valign="top" width="33%"><img src="previews/tracks.svg" width="220" alt="Photon tracks"><br><b>Photon tracks</b><br><code>/scene tracks</code><br>Photons bounce down both sides.</td>
-</tr>
-</table>
+| CT scan | Sinogram | Clearing image |
+|:---:|:---:|:---:|
+| ![CT scan](previews/orbit.svg) | ![Sinogram](previews/sinogram.svg) | ![Clearing image](previews/clean.svg) |
+| `/scene orbit`<br>An X-ray source and a<br>detector circle a head. | `/scene sinogram`<br>The waves a CT scan records<br>before they become an image. | `/scene clean`<br>A hazy image slowly clears. |
+
+| Ripples | Photon tracks |
+|:---:|:---:|
+| ![Ripples](previews/ripples.svg) | ![Photon tracks](previews/tracks.svg) |
+| `/scene ripples`<br>Thin beams land and spread<br>out. | `/scene tracks`<br>Photons bounce down both<br>sides. |
 
 One more: `/scene owl-plain` is Kernel without the moving waves at the side of the chat.
 
@@ -117,6 +109,8 @@ Still stuck? [Open an issue](https://github.com/kernel-owl/claude-scenes/issues)
 
 To know when to move, the plugin checks when Claude starts, stops or uses a tool, and the name of that tool. It does not
 read your messages or files, and it sends nothing anywhere. It saves one thing: the name of the scene you picked.
+
+To report a security problem privately, see [SECURITY.md](SECURITY.md).
 
 ## Who made this
 
