@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1640 575 280 300" width="280" height="300" preserveAspectRatio="xMaxYMax slice">
+<style>
+.page { fill: #efe7d5 }
+.line { fill: none; stroke: #94702c; stroke-linecap: round; stroke-linejoin: round }
+.hot { fill: none; stroke: #94702c; stroke-linecap: round }
+.gold { fill: #94702c }
+.pale { fill: #7d5c1f }
+.haze { stop-color: #94702c }
+.mote { fill: #94702c; opacity: 0.22 }
+@media (prefers-color-scheme: dark) {
+.page { fill: #0e2a22 }
+.line { stroke: #c9a45c }
+.hot { stroke: #f0dca4 }
+.gold { fill: #c9a45c }
+.pale { fill: #f0dca4 }
+.haze { stop-color: #e8cf8f }
+.mote { fill: #e8cf8f }
+}
+.m1 { animation: rise 46s ease-in-out infinite alternate }
+.m2 { animation: rise 61s ease-in-out infinite alternate-reverse }
+@keyframes rise { from { transform: translate(0px, 40px) } to { transform: translate(18px, -60px) } }
+.turn { transform: rotate(35deg); animation: turn 60s linear infinite }
+@keyframes turn { from { transform: rotate(0deg) } to { transform: rotate(360deg) } }
+</style>
+<rect class="page" width="1920" height="1080"/>
+<g class="m1"><circle class="mote" cx="520" cy="560" r="1.8"/><circle class="mote" cx="618" cy="250" r="1.6"/><circle class="mote" cx="1702" cy="330" r="1.8"/><circle class="mote" cx="1872" cy="210" r="1.6"/></g>
+<g class="m2"><circle class="mote" cx="446" cy="420" r="1.6"/><circle class="mote" cx="610" cy="800" r="1.8"/><circle class="mote" cx="1690" cy="180" r="1.6"/><circle class="mote" cx="470" cy="180" r="1.6"/></g>
+<g transform="translate(1787 720)">
+<circle class="line" r="112" stroke-width="1" stroke-dasharray="2 9" opacity="0.5"/>
+<path class="line" stroke-width="2" opacity="0.8" d="M0 -56C5 -56 7 -50 14 -47C36 -38 43 -14 42 8C41 36 24 54 0 54C-24 54 -41 36 -42 8C-43 -14 -36 -38 -14 -47C-7 -50 -5 -56 0 -56Z"/>
+<path class="line" stroke-width="1.2" opacity="0.4" d="M0 -36C22 -34 33 -14 32 8C31 30 18 44 0 44C-18 44 -31 30 -32 8C-33 -14 -22 -34 0 -36ZM0 -30V38"/>
+<g class="turn">
+<path class="gold" opacity="0.13" d="M0 -112L50 100H-50Z"/>
+<path class="line" stroke-width="1" opacity="0.5" d="M0 -112L50 100M0 -112L-50 100"/>
+<circle class="gold" cy="-112" r="11" opacity="0.2"/>
+<circle class="pale" cy="-112" r="5"/>
+<rect class="gold" x="-54" y="100" width="108" height="6" rx="2"/>
+</g>
+</g>
+</svg>

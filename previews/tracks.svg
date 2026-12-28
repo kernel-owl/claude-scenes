@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1640 200 280 300" width="280" height="300" preserveAspectRatio="none">
+<style>
+.page { fill: #efe7d5 }
+.path { fill: none; stroke: #94702c; stroke-width: 1.4; opacity: 0.28 }
+.side { stroke-width: 1; opacity: 0.2 }
+.halo, .core { fill: none; stroke: #94702c; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 5 300 }
+.halo { stroke-width: 7; opacity: 0.16 }
+.core { stroke-width: 2.2; opacity: 0.85 }
+.kick { stroke-width: 1.6; opacity: 0.6; stroke-dasharray: 30 300 }
+.dot { fill: #94702c; opacity: 0.45 }
+.mote { fill: #94702c; opacity: 0.22 }
+@media (prefers-color-scheme: dark) {
+.page { fill: #0e2a22 }
+.path { stroke: #c9a45c }
+.halo, .core { stroke: #f0dca4 }
+.dot { fill: #e8cf8f }
+.mote { fill: #e8cf8f }
+}
+.left { stroke-dashoffset: -32; animation: fly 18s linear infinite backwards }
+.right { stroke-dashoffset: -70; animation: fly 22s linear 7s infinite backwards }
+.kick { stroke-dashoffset: 40 }
+.k1 { animation: kick 18s ease-out 6.2s infinite backwards }
+.k2 { animation: kick 22s ease-out 12.3s infinite backwards }
+.k3 { animation: kick 22s ease-out 16.6s infinite backwards }
+.d1 { animation: spark 18s ease-out 3s infinite backwards }
+.d2 { animation: spark 18s ease-out 6.2s infinite backwards }
+.d3 { animation: spark 18s ease-out 9.6s infinite backwards }
+.d4 { animation: spark 18s ease-out 12s infinite backwards }
+.d5 { animation: spark 22s ease-out 12.3s infinite backwards }
+.d6 { animation: spark 22s ease-out 16.6s infinite backwards }
+.d7 { animation: spark 22s ease-out 21.7s infinite backwards }
+.m1 { animation: rise 46s ease-in-out infinite alternate }
+.m2 { animation: rise 61s ease-in-out infinite alternate-reverse }
+@keyframes fly { 0% { stroke-dashoffset: 9 } 70% { stroke-dashoffset: -104 } 100% { stroke-dashoffset: -104 } }
+@keyframes kick { 0% { stroke-dashoffset: 40 } 10% { stroke-dashoffset: -110 } 100% { stroke-dashoffset: -110 } }
+@keyframes spark { 0% { opacity: 0.45 } 3% { opacity: 1 } 18% { opacity: 0.45 } 100% { opacity: 0.45 } }
+@keyframes rise { from { transform: translate(0px, 40px) } to { transform: translate(18px, -60px) } }
+</style>
+<rect class="page" width="1920" height="1080"/>
+<g class="m1"><circle class="mote" cx="520" cy="560" r="1.8"/><circle class="mote" cx="618" cy="250" r="1.4"/><circle class="mote" cx="1702" cy="690" r="1.8"/><circle class="mote" cx="1872" cy="210" r="1.4"/></g>
+<g class="m2"><circle class="mote" cx="446" cy="420" r="1.4"/><circle class="mote" cx="610" cy="800" r="1.8"/><circle class="mote" cx="1690" cy="180" r="1.6"/><circle class="mote" cx="1880" cy="800" r="1.4"/></g>
+<path class="path" d="M480 0L443 233L563 450L473 698L518 878"/>
+<path class="path side" d="M563 450L623 593"/>
+<path class="path" d="M1808 0L1748 315L1853 548L1770 840"/>
+<path class="path side" d="M1748 315L1680 428"/>
+<path class="path side" d="M1853 548L1920 645"/>
+<path class="halo left" pathLength="100" d="M480 0L443 233L563 450L473 698L518 878"/>
+<path class="core left" pathLength="100" d="M480 0L443 233L563 450L473 698L518 878"/>
+<path class="halo right" pathLength="100" d="M1808 0L1748 315L1853 548L1770 840"/>
+<path class="core right" pathLength="100" d="M1808 0L1748 315L1853 548L1770 840"/>
+<path class="core kick k1" pathLength="100" d="M563 450L623 593"/>
+<path class="core kick k2" pathLength="100" d="M1748 315L1680 428"/>
+<path class="core kick k3" pathLength="100" d="M1853 548L1920 645"/>
+<circle class="dot d1" cx="443" cy="233" r="4"/>
+<circle class="dot d2" cx="563" cy="450" r="4.6"/>
+<circle class="dot d3" cx="473" cy="698" r="4"/>
+<circle class="dot d4" cx="518" cy="878" r="3"/>
+<circle class="dot d5" cx="1748" cy="315" r="4.6"/>
+<circle class="dot d6" cx="1853" cy="548" r="4"/>
+<circle class="dot d7" cx="1770" cy="840" r="3"/>
+</svg>

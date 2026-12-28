@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1632 612 299 320" width="280" height="300" preserveAspectRatio="xMaxYMax slice">
+<style>
+.page { fill: #efe7d5 }
+.line { fill: none; stroke: #94702c; stroke-linecap: round; stroke-linejoin: round }
+.hot { fill: none; stroke: #94702c; stroke-linecap: round }
+.gold { fill: #94702c }
+.pale { fill: #7d5c1f }
+.haze { stop-color: #94702c }
+.mote { fill: #94702c; opacity: 0.22 }
+@media (prefers-color-scheme: dark) {
+.page { fill: #0e2a22 }
+.line { stroke: #c9a45c }
+.hot { stroke: #f0dca4 }
+.gold { fill: #c9a45c }
+.pale { fill: #f0dca4 }
+.haze { stop-color: #e8cf8f }
+.mote { fill: #e8cf8f }
+}
+.m1 { animation: rise 46s ease-in-out infinite alternate }
+.m2 { animation: rise 61s ease-in-out infinite alternate-reverse }
+@keyframes rise { from { transform: translate(0px, 40px) } to { transform: translate(18px, -60px) } }
+.leaf { opacity: 0; animation: drift 17s ease-out infinite backwards }
+.star { animation: breathe 9s ease-in-out infinite alternate }
+.crown { animation: breathe 13s ease-in-out infinite alternate }
+.l0 { animation-name: drift0; animation-delay: 0s }
+@keyframes drift0 { 0% { opacity: 0; transform: translate(0px, 0px) } 12% { opacity: 0.9 } 70% { opacity: 0.35 } 100% { opacity: 0; transform: translate(-34px, -92px) } }
+.l1 { animation-name: drift1; animation-delay: 5s }
+@keyframes drift1 { 0% { opacity: 0; transform: translate(0px, 0px) } 12% { opacity: 0.9 } 70% { opacity: 0.35 } 100% { opacity: 0; transform: translate(-26px, -92px) } }
+.l2 { animation-name: drift2; animation-delay: 11s }
+@keyframes drift2 { 0% { opacity: 0; transform: translate(0px, 0px) } 12% { opacity: 0.9 } 70% { opacity: 0.35 } 100% { opacity: 0; transform: translate(-20px, -92px) } }
+.l3 { animation-name: drift3; animation-delay: 3s }
+@keyframes drift3 { 0% { opacity: 0; transform: translate(0px, 0px) } 12% { opacity: 0.9 } 70% { opacity: 0.35 } 100% { opacity: 0; transform: translate(-8px, -92px) } }
+.l4 { animation-name: drift4; animation-delay: 8s }
+@keyframes drift4 { 0% { opacity: 0; transform: translate(0px, 0px) } 12% { opacity: 0.9 } 70% { opacity: 0.35 } 100% { opacity: 0; transform: translate(10px, -92px) } }
+.l5 { animation-name: drift5; animation-delay: 14s }
+@keyframes drift5 { 0% { opacity: 0; transform: translate(0px, 0px) } 12% { opacity: 0.9 } 70% { opacity: 0.35 } 100% { opacity: 0; transform: translate(18px, -92px) } }
+.l6 { animation-name: drift6; animation-delay: 2s }
+@keyframes drift6 { 0% { opacity: 0; transform: translate(0px, 0px) } 12% { opacity: 0.9 } 70% { opacity: 0.35 } 100% { opacity: 0; transform: translate(26px, -92px) } }
+.l7 { animation-name: drift7; animation-delay: 9s }
+@keyframes drift7 { 0% { opacity: 0; transform: translate(0px, 0px) } 12% { opacity: 0.9 } 70% { opacity: 0.35 } 100% { opacity: 0; transform: translate(30px, -92px) } }
+@keyframes breathe { from { opacity: 0.7 } to { opacity: 1 } }
+</style>
+<rect class="page" width="1920" height="1080"/>
+<g class="m1"><circle class="mote" cx="520" cy="560" r="1.8"/><circle class="mote" cx="618" cy="250" r="1.6"/><circle class="mote" cx="1702" cy="330" r="1.8"/><circle class="mote" cx="1872" cy="210" r="1.6"/></g>
+<g class="m2"><circle class="mote" cx="446" cy="420" r="1.6"/><circle class="mote" cx="610" cy="800" r="1.8"/><circle class="mote" cx="1690" cy="180" r="1.6"/><circle class="mote" cx="470" cy="180" r="1.6"/></g>
+<defs><radialGradient id="glow"><stop class="haze" offset="0" stop-opacity="0.7"/><stop class="haze" offset="1" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(1528 507) scale(1.2)">
+<g class="crown"><path class="gold" opacity="0.14" d="M123 190.3L130.3 188L137.6 185.4L144.8 182.3L152.1 178.7L159.4 174.4L166.7 169.3L174 163L181.2 155.4L188.5 146.1L195.8 135.4L203.1 124.7L208.5 118.7L214 116.4L219.5 118.7L224.9 124.7L232.2 135.4L239.5 146.1L246.8 155.4L254 163L261.3 169.3L268.6 174.4L275.9 178.7L283.2 182.3L290.4 185.4L297.7 188L305 190.3Z"/><path class="line" stroke-width="2.6" d="M123 190.3L130.3 188L137.6 185.4L144.8 182.3L152.1 178.7L159.4 174.4L166.7 169.3L174 163L181.2 155.4L188.5 146.1L195.8 135.4L203.1 124.7L208.5 118.7L214 116.4L219.5 118.7L224.9 124.7L232.2 135.4L239.5 146.1L246.8 155.4L254 163L261.3 169.3L268.6 174.4L275.9 178.7L283.2 182.3L290.4 185.4L297.7 188L305 190.3"/></g>
+<path class="line" stroke-width="2.8" d="M214 119V290.6"/>
+<path class="line" stroke-width="2.6" d="M151.6 290.6H276.4"/>
+<path class="line" stroke-width="1.7" opacity="0.6" d="M214 290.6V340M214 303.6L195.8 327M214 303.6L232.2 327M195.8 327L185.4 345.2M195.8 327L201 347.8M232.2 327L242.6 345.2M232.2 327L227 347.8"/>
+<circle class="pale leaf l0" cx="150" cy="176" r="1.8"/><circle class="pale leaf l1" cx="172" cy="160" r="1.3"/><circle class="pale leaf l2" cx="192" cy="138" r="1.8"/><circle class="pale leaf l3" cx="208" cy="124" r="1.3"/><circle class="pale leaf l4" cx="222" cy="126" r="1.8"/><circle class="pale leaf l5" cx="238" cy="142" r="1.3"/><circle class="pale leaf l6" cx="258" cy="162" r="1.8"/><circle class="pale leaf l7" cx="280" cy="178" r="1.3"/>
+<g class="star"><circle cx="214" cy="114.4" r="17" fill="url(#glow)"/><path class="pale" transform="translate(214 114.4)" d="M0 -11 Q1.3 -1.3 11 0 Q1.3 1.3 0 11 Q-1.3 1.3 -11 0 Q-1.3 -1.3 0 -11 Z"/></g>
+</g>
+</svg>

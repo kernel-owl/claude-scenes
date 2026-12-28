@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1640 625 280 300" width="280" height="300" preserveAspectRatio="xMaxYMax slice">
+<style>
+.page { fill: #efe7d5 }
+.line { fill: none; stroke: #94702c; stroke-linecap: round; stroke-linejoin: round }
+.hot { fill: none; stroke: #94702c; stroke-linecap: round }
+.gold { fill: #94702c }
+.pale { fill: #7d5c1f }
+.haze { stop-color: #94702c }
+.mote { fill: #94702c; opacity: 0.22 }
+@media (prefers-color-scheme: dark) {
+.page { fill: #0e2a22 }
+.line { stroke: #c9a45c }
+.hot { stroke: #f0dca4 }
+.gold { fill: #c9a45c }
+.pale { fill: #f0dca4 }
+.haze { stop-color: #e8cf8f }
+.mote { fill: #e8cf8f }
+}
+.m1 { animation: rise 46s ease-in-out infinite alternate }
+.m2 { animation: rise 61s ease-in-out infinite alternate-reverse }
+@keyframes rise { from { transform: translate(0px, 40px) } to { transform: translate(18px, -60px) } }
+.coat { fill: #c98a3c }
+.arm { fill: none; stroke: #c98a3c; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round }
+.far { stroke: #a56d2b }
+.bar { fill: none; stroke: #7c4a1c; stroke-linecap: round }
+.cream { fill: #efe4c6 }
+.chalk { fill: none; stroke: #efe4c6; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+.c1, .c2, .c3, .c4 { stroke-dasharray: 101 101; stroke-dashoffset: 0 }
+.drawing, .limp, .dizzy, .stars, .photon { opacity: 0 }
+.cat { transform-origin: 178px 262px; animation: cat 14s ease-in-out infinite }
+.head { transform-origin: 176px 122px; animation: head 14s ease-in-out infinite }
+.tail { transform-origin: 200px 238px; animation: tail 2.4s ease-in-out infinite alternate }
+.reach { transform-origin: 166px 150px; animation: reach 14s ease-in-out infinite }
+.left { animation: rub 0.9s ease-in-out infinite alternate }
+.right { animation: rub 0.9s ease-in-out infinite alternate-reverse }
+.ring { animation: spin 2.4s linear infinite }
+.wiped { animation: wiped 14s linear infinite }
+.spot { animation: spot 14s linear infinite }
+.brow { animation: brow 14s ease-in-out infinite }
+.drawing { animation: drawing 14s linear infinite }
+@keyframes drawing { 0% { opacity: 1 } 0% { opacity: 1 } 42% { opacity: 1 } 42.4% { opacity: 0 } 99.6% { opacity: 0 } 100% { opacity: 1 } }
+.rubbing { animation: rubbing 14s linear infinite }
+@keyframes rubbing { 0% { opacity: 0 } 42.1% { opacity: 0 } 42.5% { opacity: 1 } 73% { opacity: 1 } 73.4% { opacity: 0 } 100% { opacity: 0 } }
+.limp { animation: limp 14s linear infinite }
+@keyframes limp { 0% { opacity: 0 } 73.1% { opacity: 0 } 73.5% { opacity: 1 } 99% { opacity: 1 } 99.4% { opacity: 0 } 100% { opacity: 0 } }
+.sly { animation: sly 14s linear infinite }
+@keyframes sly { 0% { opacity: 1 } 0% { opacity: 1 } 73% { opacity: 1 } 73.4% { opacity: 0 } 99.6% { opacity: 0 } 100% { opacity: 1 } }
+.dizzy { animation: dizzy 14s linear infinite }
+@keyframes dizzy { 0% { opacity: 0 } 73.1% { opacity: 0 } 73.5% { opacity: 1 } 99% { opacity: 1 } 99.4% { opacity: 0 } 100% { opacity: 0 } }
+.stars { animation: stars 14s linear infinite }
+@keyframes stars { 0% { opacity: 0 } 74.6% { opacity: 0 } 75% { opacity: 1 } 97% { opacity: 1 } 97.4% { opacity: 0 } 100% { opacity: 0 } }
+.photon { animation: photon 14s linear infinite }
+@keyframes photon { 0% { opacity: 0 } 63.6% { opacity: 0 } 64% { opacity: 1 } 73.5% { opacity: 1 } 73.9% { opacity: 0 } 100% { opacity: 0 } }
+.c1 { animation: c1 14s linear infinite }
+@keyframes c1 { 0% { stroke-dashoffset: 101 } 3% { stroke-dashoffset: 101 } 12% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: 0 } }
+.c2 { animation: c2 14s linear infinite }
+@keyframes c2 { 0% { stroke-dashoffset: 101 } 13% { stroke-dashoffset: 101 } 21% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: 0 } }
+.c3 { animation: c3 14s linear infinite }
+@keyframes c3 { 0% { stroke-dashoffset: 101 } 22% { stroke-dashoffset: 101 } 31% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: 0 } }
+.c4 { animation: c4 14s linear infinite }
+@keyframes c4 { 0% { stroke-dashoffset: 101 } 32% { stroke-dashoffset: 101 } 41% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: 0 } }
+
+@keyframes wiped { 0% { opacity: 1 } 95% { opacity: 1 } 98% { opacity: 0 } 100% { opacity: 0 } }
+@keyframes reach { 0% { transform: rotate(0deg) } 2% { transform: rotate(8.5deg) } 4% { transform: rotate(-4.8deg) } 6% { transform: rotate(12.1deg) } 8% { transform: rotate(3deg) } 10% { transform: rotate(-1.8deg) } 12% { transform: rotate(9.4deg) } 14% { transform: rotate(-9.7deg) } 16% { transform: rotate(-0.7deg) } 18% { transform: rotate(-1.5deg) } 20% { transform: rotate(-12.9deg) } 22% { transform: rotate(5.1deg) } 24% { transform: rotate(-5.9deg) } 26% { transform: rotate(-0.9deg) } 28% { transform: rotate(10.6deg) } 30% { transform: rotate(-4.2deg) } 32% { transform: rotate(10.8deg) } 34% { transform: rotate(4.4deg) } 36% { transform: rotate(-4.3deg) } 38% { transform: rotate(8.6deg) } 40% { transform: rotate(-9.6deg) } 100% { transform: rotate(0deg) } }
+@keyframes rub { from { transform: translate(0px, -3px) } to { transform: translate(-2px, 4px) } }
+@keyframes spot { 0% { transform: translate(24px, 100px) } 64% { transform: translate(24px, 100px) } 68% { transform: translate(52px, 130px) } 73% { transform: translate(166px, 70px) } 100% { transform: translate(166px, 70px) } }
+@keyframes cat { 0% { transform: rotate(-2deg) } 42% { transform: rotate(-2deg) } 46% { transform: translateX(6px) rotate(3deg) } 50% { transform: translateX(6px) scale(1, 0.97) } 56% { transform: translateX(6px) scale(1, 1.02) } 62% { transform: translateX(6px) scale(1, 0.97) } 73% { transform: translateX(6px) scale(1, 1.02) } 74.5% { transform: translateX(8px) scale(1.16, 0.74) } 77% { transform: translateX(7px) scale(0.95, 1.07) } 79% { transform: translateX(6px) rotate(5deg) } 84% { transform: translateX(6px) rotate(-5deg) } 89% { transform: translateX(6px) rotate(4deg) } 94% { transform: translateX(6px) rotate(-3deg) } 100% { transform: rotate(-2deg) } }
+@keyframes head { 0% { transform: rotate(-4deg) } 20% { transform: rotate(3deg) } 42% { transform: rotate(-4deg) } 48% { transform: rotate(5deg) } 60% { transform: rotate(-3deg) } 73% { transform: rotate(4deg) } 75% { transform: rotate(14deg) } 82% { transform: rotate(-8deg) } 90% { transform: rotate(8deg) } 100% { transform: rotate(-4deg) } }
+@keyframes tail { from { transform: rotate(-9deg) } to { transform: rotate(11deg) } }
+@keyframes brow { 0% { transform: translateY(0px) } 50% { transform: translateY(0px) } 52% { transform: translateY(-6px) } 54% { transform: translateY(0px) } 56% { transform: translateY(-6px) } 58% { transform: translateY(0px) } 100% { transform: translateY(0px) } }
+@keyframes spin { 0% { transform: translate(46px, 0px) scale(0.75) } 8.3% { transform: translate(39.8px, 6px) scale(0.75) } 16.7% { transform: translate(23px, 10.4px) scale(0.75) } 25% { transform: translate(0px, 12px) scale(0.75) } 33.3% { transform: translate(-23px, 10.4px) scale(0.75) } 41.7% { transform: translate(-39.8px, 6px) scale(0.75) } 50% { transform: translate(-46px, 0px) scale(0.75) } 58.3% { transform: translate(-39.8px, -6px) scale(0.75) } 66.7% { transform: translate(-23px, -10.4px) scale(0.75) } 75% { transform: translate(0px, -12px) scale(0.75) } 83.3% { transform: translate(23px, -10.4px) scale(0.75) } 91.7% { transform: translate(39.8px, -6px) scale(0.75) } 100% { transform: translate(46px, 0px) scale(0.75) } }
+.sino { opacity: 0.65; animation: slide 80s linear -0.001s infinite }
+@keyframes slide { from { transform: translateY(-720px) } to { transform: translateY(0px) } }
+</style>
+<rect class="page" width="1920" height="1080"/>
+<g class="m1"><circle class="mote" cx="520" cy="560" r="1.8"/><circle class="mote" cx="618" cy="250" r="1.6"/><circle class="mote" cx="1702" cy="330" r="1.8"/><circle class="mote" cx="1872" cy="210" r="1.6"/></g>
+<g class="m2"><circle class="mote" cx="446" cy="420" r="1.6"/><circle class="mote" cx="610" cy="800" r="1.8"/><circle class="mote" cx="1690" cy="180" r="1.6"/><circle class="mote" cx="470" cy="180" r="1.6"/></g>
+<defs><radialGradient id="glow"><stop class="haze" offset="0" stop-opacity="0.7"/><stop class="haze" offset="1" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(1667 640)">
+<path fill="none" stroke="#7d5c1f" stroke-width="5" stroke-linecap="round" d="M22 186L10 262M92 186L104 262M57 60V74"/>
+<rect x="2" y="72" width="110" height="118" rx="4" fill="#94702c"/><rect x="8" y="78" width="98" height="106" rx="2" fill="#1d4a3b"/><rect x="18" y="188" width="78" height="6" rx="2" fill="#7d5c1f"/>
+<g class="wiped"><path class="chalk c1" pathLength="100" d="M18 94H30V106H18ZM24 100L46 122"/><path class="chalk c2" pathLength="100" d="M64 130A12 12 0 1 1 40 130A12 12 0 1 1 64 130"/><path class="chalk c3" pathLength="100" d="M60 139L74 153M74 144V153H65"/><path class="chalk c4" pathLength="100" d="M66 160C72 157 77 158 82 162C87 158 92 157 98 160V175C92 172 87 173 82 177C77 173 72 172 66 175ZM82 162V177"/></g>
+<g class="cat"><g class="tail"><path fill="none" stroke="#c98a3c" stroke-width="13" stroke-linecap="round" d="M198 238C230 240 230 208 220 190C212 174 222 160 232 162"/><path fill="none" stroke="#7c4a1c" stroke-width="13" stroke-dasharray="4 14" d="M214 236C230 226 226 204 220 190"/><path fill="none" stroke="#efe4c6" stroke-width="13" stroke-linecap="round" d="M226 163L232 162"/></g>
+<g class="limp"><path class="arm far" d="M188 150L204 188"/><ellipse class="cream" cx="205" cy="192" rx="9" ry="8"/></g><g class="drawing"><path class="arm far" d="M188 152L206 170L192 186"/><ellipse class="cream" cx="190" cy="187" rx="9" ry="8"/></g><g class="rubbing"><g class="right"><path class="arm far" d="M184 152L158 178L138 160"/><ellipse class="cream" cx="134" cy="157" rx="9" ry="8"/></g></g>
+<path class="arm far" d="M190 236V254"/><ellipse class="cream" cx="184" cy="257" rx="14" ry="6"/>
+<path class="coat" d="M152 244C148 210 152 172 160 142C164 124 188 124 194 142C206 174 210 214 204 244C196 254 160 254 152 244Z"/><path class="cream" d="M154 238C151 206 155 174 163 146C172 154 174 204 168 244C162 246 156 244 154 238Z"/><path class="bar" stroke-width="4.500" d="M203 176L190 178M206 194L191 195M207 212L192 212"/>
+<path class="arm" d="M164 238V254"/><ellipse class="cream" cx="157" cy="257" rx="15" ry="6.500"/>
+<path fill="#2f7a58" d="M156 126C168 134 186 134 198 124L197 136C186 143 168 143 158 137ZM164 136L156 160L178 141Z"/>
+<g class="head"><g transform="translate(174 92) scale(1.08)">
+<path class="coat" d="M10 -22L34 -54L36 -8Z"/><path fill="#8f5a44" d="M17 -24L31 -43L31 -16Z"/>
+<path class="coat" d="M39 0Q39.9 2.9 42.3 5.8L38.4 5.5Q38.7 8.5 39.4 11.4L36.6 10.8Q36.3 13.8 38.4 17.9L33.8 15.8Q32.8 18.6 33.2 22.4L29.9 20.2Q28.3 22.8 27.6 26.3L25.1 23.9Q23 26.3 21.7 29.8L19.6 26.9Q17 28.8 14.9 31.6L13.6 28.9Q10.6 30.4 8 33.8L7.2 29.9Q4 30.9 0.8 32.8L0.8 29.9Q-2.6 30.4 0.2 32.3L-5.6 28.9Q-9 28.8 -7.3 32.8L-11.6 26.9Q-15 26.3 -13.9 30.1L-17.1 23.9Q-20.3 22.8 -20.3 27L-21.9 20.2Q-24.8 18.6 -24.4 21.8L-25.8 15.8Q-28.3 13.8 -28.4 16.9L-28.6 10.8Q-30.7 8.5 -32.7 11.9L-30.4 5.5Q-31.9 2.9 -34.3 5.8L-31 0Q-31.9 -2.9 -33.8 -0.3L-30.4 -5.5Q-30.7 -8.5 -35.4 -6.6L-28.6 -10.8Q-28.3 -13.8 -31.8 -12.2L-25.8 -15.8Q-24.8 -18.6 -29.5 -18.2L-21.9 -20.2Q-20.3 -22.8 -24.7 -22.9L-17.1 -23.9Q-15 -26.3 -19.4 -27.1L-11.6 -26.9Q-9 -28.8 -13 -30L-5.6 -28.9Q-2.6 -30.4 -6.1 -31.6L0.8 -29.9Q4 -30.9 0.7 -33.5L7.2 -29.9Q10.6 -30.4 14.2 -32L13.6 -28.9Q17 -28.8 20.5 -29.2L19.6 -26.9Q23 -26.3 26.9 -26.5L25.1 -23.9Q28.3 -22.8 32.3 -22.6L29.9 -20.2Q32.8 -18.6 36.6 -17.7L33.8 -15.8Q36.3 -13.8 40.7 -12.5L36.6 -10.8Q38.7 -8.5 42.1 -6.4L38.4 -5.5Q39.9 -2.9 43.6 -0.3Z"/>
+<path class="coat" d="M-20 -18L-12 -58L14 -27Z"/><path fill="#8f5a44" d="M-13 -24L-9 -46L6 -28Z"/>
+<path class="bar" stroke-width="4" d="M37 -8L27 -5M38 1L28 2"/>
+<path class="coat" d="M30 8L47 15L34 17L42 27L24 22Z"/><path class="cream" d="M-13 3C-19 -1 -30 3 -33 10C-37 19 -29 27 -20 26C-12 30 4 27 7 18C9 8 -4 1 -13 3Z"/>
+<g class="sly"><ellipse cx="-17" cy="-9" rx="9" ry="11" fill="#fbf6e4"/><ellipse cx="3" cy="-9" rx="10" ry="12" fill="#fbf6e4"/><ellipse cx="-21" cy="-7" rx="3.600" ry="6.500" fill="#23402f"/><ellipse cx="-2" cy="-7" rx="4" ry="7" fill="#23402f"/><path class="coat" d="M-28 -10L-28 -23H15V-13L-7 -10L-9 -8Z"/><path fill="none" stroke="#7c4a1c" stroke-width="2.400" stroke-linecap="round" d="M-27 -15L-9 -8M-6 -8L14 -14"/><path fill="#5a2a22" d="M-30 14C-22 18 -8 18 5 7C6 19 -6 27 -18 24C-25 22 -29 18 -30 14Z"/><path fill="#fffbf3" d="M-28 15C-20 19 -8 18 4 9L3 13C-7 20 -19 21 -26 18Z"/></g>
+<g class="dizzy"><circle cx="-17" cy="-9" r="10" fill="#fbf6e4"/><path fill="none" stroke="#3f2a14" stroke-width="1.800" stroke-linecap="round" d="M-17 -9c2 -3 5 0 3 3s-8 2 -8 -3s6 -9 10 -5"/><circle cx="4" cy="-9" r="10" fill="#fbf6e4"/><path fill="none" stroke="#3f2a14" stroke-width="1.800" stroke-linecap="round" d="M4 -9c2 -3 5 0 3 3s-8 2 -8 -3s6 -9 10 -5"/><ellipse cx="-13" cy="18" rx="6" ry="5" fill="#5a2a22"/><path fill="#c9776a" d="M-17 19C-18 29 -9 29 -9 19Z"/></g>
+<g class="brow"><path class="bar" stroke-width="3.600" d="M-29 -24L-12 -19M-4 -20L14 -27"/></g>
+<path fill="#8a4f45" d="M-29 2C-26 0 -20 0 -17 2C-18 7 -21 9 -23 9C-25 9 -28 7 -29 2Z"/><path fill="none" stroke="#5a2a22" stroke-width="1.500" stroke-linecap="round" d="M-23 9V14"/><path fill="none" stroke="#efe4c6" stroke-width="1.100" stroke-linecap="round" d="M0 12L27 4M1 16L29 15M0 20L25 26M-30 12L-46 8M-31 16L-46 18"/>
+</g></g>
+<g class="drawing"><g class="reach"><path class="arm " d="M166 152L136 160L108 136"/><ellipse class="cream" cx="105" cy="133" rx="9" ry="8"/><path stroke="#fffbf3" stroke-width="5" stroke-linecap="round" d="M98 129L90 124"/></g></g>
+<g class="rubbing"><g class="left"><path class="arm " d="M166 154L148 182L130 166"/><ellipse class="cream" cx="127" cy="163" rx="9" ry="8"/></g></g><g class="limp"><path class="arm " d="M164 152L152 192"/><ellipse class="cream" cx="151" cy="196" rx="9" ry="8"/></g>
+<g class="stars"><g transform="translate(176 36)"><path class="pale ring" style="animation-delay:-0s" d="M0 -11 Q1.3 -1.3 11 0 Q1.3 1.3 0 11 Q-1.3 1.3 -11 0 Q-1.3 -1.3 0 -11 Z"/><path class="pale ring" style="animation-delay:-0.8s" d="M0 -11 Q1.3 -1.3 11 0 Q1.3 1.3 0 11 Q-1.3 1.3 -11 0 Q-1.3 -1.3 0 -11 Z"/><path class="pale ring" style="animation-delay:-1.6s" d="M0 -11 Q1.3 -1.3 11 0 Q1.3 1.3 0 11 Q-1.3 1.3 -11 0 Q-1.3 -1.3 0 -11 Z"/></g></g></g>
+<g class="photon"><g class="spot"><circle r="13" fill="#e8cf8f" opacity="0.28"/><circle r="5.500" fill="#f0dca4"/></g></g>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "kernel-owl",
+  "description": "Animated scenes and themes for Claude Code by kernel-owl",
+  "owner": { "name": "kernel-owl" },
+  "plugins": [{ "name": "forest-gold", "source": "./" }]
+}

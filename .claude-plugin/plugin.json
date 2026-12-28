@@ -1,0 +1,8 @@
+{
+  "name": "forest-gold",
+  "version": "0.12.1",
+  "description": "Animated animals and physics scenes behind your chat in the Claude desktop app, with a forest green and gold theme",
+  "author": { "name": "kernel-owl" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

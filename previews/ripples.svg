@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="401 520 280 300" width="280" height="300" preserveAspectRatio="xMaxYMax slice">
+<style>
+.page { fill: #efe7d5 }
+.line { fill: none; stroke: #94702c; stroke-linecap: round; stroke-linejoin: round }
+.hot { fill: none; stroke: #94702c; stroke-linecap: round }
+.gold { fill: #94702c }
+.pale { fill: #7d5c1f }
+.haze { stop-color: #94702c }
+.mote { fill: #94702c; opacity: 0.22 }
+@media (prefers-color-scheme: dark) {
+.page { fill: #0e2a22 }
+.line { stroke: #c9a45c }
+.hot { stroke: #f0dca4 }
+.gold { fill: #c9a45c }
+.pale { fill: #f0dca4 }
+.haze { stop-color: #e8cf8f }
+.mote { fill: #e8cf8f }
+}
+.m1 { animation: rise 46s ease-in-out infinite alternate }
+.m2 { animation: rise 61s ease-in-out infinite alternate-reverse }
+@keyframes rise { from { transform: translate(0px, 40px) } to { transform: translate(18px, -60px) } }
+.beam { opacity: 0.85; stroke-dasharray: 9 300; stroke-dashoffset: 12 }
+.glow { opacity: 0.3 }
+.ring { opacity: 0.25 }
+.r1 { transform: scale(0.35) }
+.r2 { transform: scale(0.65) }
+.left.beam { animation: land 15s ease-in infinite backwards }
+.left.glow { animation: glow 15s ease-out 2.2s infinite backwards }
+.left.r1 { animation: ring 15s ease-out 2.2s infinite backwards }
+.left.r2 { animation: ring 15s ease-out 3.6s infinite backwards }
+.left.r3 { animation: ring 15s ease-out 5s infinite backwards }
+.right.beam { animation: land 19s ease-in 6s infinite backwards }
+.right.glow { animation: glow 19s ease-out 8.8s infinite backwards }
+.right.r1 { animation: ring 19s ease-out 8.8s infinite backwards }
+.right.r2 { animation: ring 19s ease-out 10.2s infinite backwards }
+.right.r3 { animation: ring 19s ease-out 11.6s infinite backwards }
+@keyframes land { 0% { stroke-dashoffset: 12 } 15% { stroke-dashoffset: -101 } 100% { stroke-dashoffset: -101 } }
+@keyframes glow { 0% { opacity: 0.12 } 8% { opacity: 0.6 } 70% { opacity: 0.12 } 100% { opacity: 0.12 } }
+@keyframes ring { 0% { opacity: 0; transform: scale(0.04) } 6% { opacity: 0.75 } 55% { opacity: 0; transform: scale(1) } 100% { opacity: 0; transform: scale(1) } }
+</style>
+<rect class="page" width="1920" height="1080"/>
+<g class="m1"><circle class="mote" cx="520" cy="560" r="1.8"/><circle class="mote" cx="618" cy="250" r="1.6"/><circle class="mote" cx="1702" cy="330" r="1.8"/><circle class="mote" cx="1872" cy="210" r="1.6"/></g>
+<g class="m2"><circle class="mote" cx="446" cy="420" r="1.6"/><circle class="mote" cx="610" cy="800" r="1.8"/><circle class="mote" cx="1690" cy="180" r="1.6"/><circle class="mote" cx="470" cy="180" r="1.6"/></g>
+<defs><radialGradient id="pool"><stop class="haze" offset="0" stop-opacity="0.75"/><stop class="haze" offset="0.3" stop-opacity="0.22"/><stop class="haze" offset="1" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(541 690)">
+<path class="line" stroke-width="1" opacity="0.16" d="M0 -690V0"/>
+<path class="hot beam left" stroke-width="2.4" pathLength="100" d="M0 -690V0"/>
+<ellipse class="glow left" rx="112" ry="40" fill="url(#pool)"/>
+<ellipse class="line ring r1 left" rx="118" ry="42" stroke-width="1.6"/>
+<ellipse class="line ring r2 left" rx="118" ry="42" stroke-width="1.3"/>
+<ellipse class="line ring r3 left" rx="118" ry="42" stroke-width="1"/>
+<circle class="pale" r="3" opacity="0.8"/>
+</g>
+<g transform="translate(1787 520)">
+<path class="line" stroke-width="1" opacity="0.16" d="M0 -520V0"/>
+<path class="hot beam right" stroke-width="2.4" pathLength="100" d="M0 -520V0"/>
+<ellipse class="glow right" rx="112" ry="40" fill="url(#pool)"/>
+<ellipse class="line ring r1 right" rx="118" ry="42" stroke-width="1.6"/>
+<ellipse class="line ring r2 right" rx="118" ry="42" stroke-width="1.3"/>
+<ellipse class="line ring r3 right" rx="118" ry="42" stroke-width="1"/>
+<circle class="pale" r="3" opacity="0.8"/>
+</g>
+</svg>

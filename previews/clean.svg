@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1640 590 280 300" width="280" height="300" preserveAspectRatio="xMaxYMax slice">
+<style>
+.page { fill: #efe7d5 }
+.line { fill: none; stroke: #94702c; stroke-linecap: round; stroke-linejoin: round }
+.hot { fill: none; stroke: #94702c; stroke-linecap: round }
+.gold { fill: #94702c }
+.pale { fill: #7d5c1f }
+.haze { stop-color: #94702c }
+.mote { fill: #94702c; opacity: 0.22 }
+@media (prefers-color-scheme: dark) {
+.page { fill: #0e2a22 }
+.line { stroke: #c9a45c }
+.hot { stroke: #f0dca4 }
+.gold { fill: #c9a45c }
+.pale { fill: #f0dca4 }
+.haze { stop-color: #e8cf8f }
+.mote { fill: #e8cf8f }
+}
+.m1 { animation: rise 46s ease-in-out infinite alternate }
+.m2 { animation: rise 61s ease-in-out infinite alternate-reverse }
+@keyframes rise { from { transform: translate(0px, 40px) } to { transform: translate(18px, -60px) } }
+.sharp { opacity: 0.85; animation: clear 15s ease-in-out infinite alternate }
+.veil { opacity: 0.2; animation: lift 15s ease-in-out infinite alternate }
+@keyframes clear { 0% { opacity: 0.12 } 15% { opacity: 0.12 } 80% { opacity: 1 } 100% { opacity: 1 } }
+@keyframes lift { 0% { opacity: 1 } 15% { opacity: 1 } 80% { opacity: 0 } 100% { opacity: 0 } }
+</style>
+<rect class="page" width="1920" height="1080"/>
+<g class="m1"><circle class="mote" cx="520" cy="560" r="1.8"/><circle class="mote" cx="618" cy="250" r="1.6"/><circle class="mote" cx="1702" cy="330" r="1.8"/><circle class="mote" cx="1872" cy="210" r="1.6"/></g>
+<g class="m2"><circle class="mote" cx="446" cy="420" r="1.6"/><circle class="mote" cx="610" cy="800" r="1.8"/><circle class="mote" cx="1690" cy="180" r="1.6"/><circle class="mote" cx="470" cy="180" r="1.6"/></g>
+<defs><radialGradient id="veil"><stop class="haze" offset="0" stop-opacity="0.55"/><stop class="haze" offset="0.6" stop-opacity="0.3"/><stop class="haze" offset="1" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(1787 740)">
+<circle class="gold" r="104" opacity="0.1"/>
+<g class="sharp"><circle class="line" r="104" stroke-width="2"/>
+<circle class="gold" cx="62" cy="0" r="17" opacity="0.75"/><circle class="line" cx="62" cy="0" r="17" stroke-width="1"/><circle class="gold" cx="31" cy="54" r="17" opacity="0.12"/><circle class="line" cx="31" cy="54" r="17" stroke-width="1"/><circle class="gold" cx="-31" cy="54" r="17" opacity="0.5"/><circle class="line" cx="-31" cy="54" r="17" stroke-width="1"/><circle class="gold" cx="-62" cy="0" r="17" opacity="0.2"/><circle class="line" cx="-62" cy="0" r="17" stroke-width="1"/><circle class="gold" cx="-31" cy="-54" r="17" opacity="0.9"/><circle class="line" cx="-31" cy="-54" r="17" stroke-width="1"/><circle class="gold" cx="31" cy="-54" r="17" opacity="0.35"/><circle class="line" cx="31" cy="-54" r="17" stroke-width="1"/>
+<circle class="line" r="20" stroke-width="1.4"/><path class="line" stroke-width="1" d="M-8 0H8M0 -8V8"/></g>
+<circle class="veil" r="132" fill="url(#veil)"/>
+</g>
+</svg>
